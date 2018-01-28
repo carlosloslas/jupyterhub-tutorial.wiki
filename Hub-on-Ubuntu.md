@@ -19,4 +19,7 @@ Notes on the installation & configuration of Jupyterhub on Ubuntu
 
 `sudo apt-get install docker.io`
 
+# Configuration
+
+Notes on the configuration of the Jupyterhub server
 
